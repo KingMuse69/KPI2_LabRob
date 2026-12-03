@@ -1,6 +1,6 @@
 LEGO "BrickVault" online store
 
-Domain Description
+Domain Description:
 An online store selling LEGO building sets to individual buyers.
 
 System scope
