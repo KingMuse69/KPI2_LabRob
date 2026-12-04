@@ -1,0 +1,11 @@
+AI interaction log
+
+This is the list of all interactions with my AI that were used to assist me with this lab work.
+
+1. Proof-Read
+Prompt:
+- Проаналізуй мій початковий опис домену онлайн-магазину LEGO (README.md та spec.md). Перевір, чи всі сутності мають мінімально необхідні атрибути, чи немає зайвих зв'язків та чи правильно виділено асоціативну сутність OrderItem.
+
+Outcome:
+- Підтверджено доцільність асоціативної сутності OrderItem, оскільки вона зберігає власні атрибути (quantity, unit_price) для фіксації історичної ціни набору.
+- Виявлено незавершений зв'язок Order — Payment та відсутність секції Acceptance Criteria у spec.md
